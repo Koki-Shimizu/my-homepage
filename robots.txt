@@ -1,0 +1,6 @@
+# 検索エンジンと AI 検索（ChatGPT、Claude、Perplexity、Gemini など）のどちらにも
+# ページ全体を読んでもらう設定。
+User-agent: *
+Allow: /
+
+Sitemap: https://san-terrace.com/sitemap.xml

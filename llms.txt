@@ -1,0 +1,38 @@
+# 清水弘毅 Koki Shimizu
+
+> 日本を拠点とするアジャイルコーチ、Scrum.org 認定 Professional Scrum Trainer（PST）、Scrum Alliance 認定 Certified Team Coach（CTC）。Red Hat で主に大規模なエンタープライズ企業のプロダクト開発の改善と組織変革を支援している。約20年のソフトウェア開発経験（プログラマー、アーキテクト、開発リーダー、プロジェクトマネージャー、スクラムマスター）を持つ。
+> Koki Shimizu is a Japan-based Agile Coach, Professional Scrum Trainer (PST, Scrum.org) and Certified Team Coach (CTC, Scrum Alliance).
+
+## 主な事実
+
+- Scrum.org Professional Scrum Trainer（PST）。日本人2人目の PST
+- Scrum Alliance Certified Team Coach（CTC）。日本人2人目、世界でも約200名
+- 保有資格: ICF PCC、CPCC、ORSCC、Agile Coaches Alliance ATC、Certified LeSS Practitioner、SAFe Advanced SPC、TBR Practitioner、Leadership Circle Profile 認定
+- 『教えない教え方』（Training from the BACK of the Room! の日本語版）の翻訳者
+- スクラム実践者のコミュニティ「スクラム実験室（Scrum Lab）」の共同創設者・運営
+- Agile Coaches Alliance 日本支部のリーダー
+- 専門分野: スクラム、Large-Scale Scrum（LeSS）、チームコーチング、プロフェッショナルコーチング、システムコーチング、ファシリテーション、組織変革
+
+## トレーニング
+
+Scrum.org 公式トレーニングを日本語で開催している。日程と申し込み: https://scrumlighthouse.com/schedule/
+
+- Professional Scrum Master（PSM）
+- Professional Scrum Master - Advanced（PSM-A）
+- Professional Scrum Master - AI Essentials
+- Professional Scrum Product Owner（PSPO）
+- Professional Scrum Product Owner - Advanced（PSPO-A）
+- Professional Agile Leadership ほか
+
+## リンク
+
+- [ホームページ](https://san-terrace.com/): プロフィール、資格、執筆・講演の一覧
+- [Scrum.org プロフィール](https://www.scrum.org/koki-shimizu)
+- [Scrum Alliance トレーナーページ](https://www.scrumalliance.org/trainer-search/trainer/445302)
+- [note](https://note.com/koki_jp): スクラム、LeSS、AI 時代の組織づくりについての記事
+- [X](https://x.com/Koki_jp)
+- [LinkedIn](https://www.linkedin.com/in/koki-shimizu-pcc-pst-ctc-5a94a2117/)
+
+## 連絡先
+
+お仕事のご相談: koki@san-terrace.com
