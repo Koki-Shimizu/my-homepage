@@ -61,7 +61,13 @@ h1 {
   color: var(--color-muted);
 }
 
-.hero__lead { margin: 0 0 calc(var(--space) * 1.5); }
+.hero__lead { margin: 0 0 calc(var(--space) * 0.25); }
+
+.hero__tagline {
+  margin: 0 0 calc(var(--space) * 1.5);
+  color: var(--color-muted);
+  font-size: 0.95rem;
+}
 
 .button {
   display: inline-block;
