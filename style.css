@@ -163,6 +163,41 @@ ul { padding-left: 1.25rem; }
   font-variant-numeric: tabular-nums;
 }
 
+.voices__note {
+  margin: 0 0 var(--space);
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+.voices {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 0.75rem;
+}
+.voices blockquote {
+  position: relative;
+  height: 100%;
+  margin: 0;
+  padding: 1.75rem var(--space) var(--space);
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+.voices blockquote::before {
+  content: "\201C";
+  position: absolute;
+  top: 0.1rem;
+  left: 0.75rem;
+  color: var(--color-accent);
+  font-family: Georgia, serif;
+  font-size: 2.4rem;
+  line-height: 1;
+}
+.voices p { margin: 0; }
+
 /* Footer */
 .footer {
   max-width: var(--max-width);
