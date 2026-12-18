@@ -1,6 +1,6 @@
 # 清水弘毅 Koki Shimizu
 
-> 日本を拠点とするアジャイルコーチ、Scrum.org 認定 Professional Scrum Trainer（PST）、Scrum Alliance 認定 Certified Team Coach（CTC）。Red Hat で主に大規模なエンタープライズ企業のプロダクト開発の改善と組織変革を支援している。約20年のソフトウェア開発経験（プログラマー、アーキテクト、開発リーダー、プロジェクトマネージャー、スクラムマスター）を持つ。
+> 日本を拠点とするアジャイルコーチ、組織変革コンサルタント、Scrum.org 認定 Professional Scrum Trainer（PST）、Scrum Alliance 認定 Certified Team Coach（CTC）。Red Hat で主に大規模なエンタープライズ企業のプロダクト開発の改善と組織変革を支援している。約20年のソフトウェア開発経験（プログラマー、アーキテクト、開発リーダー、プロジェクトマネージャー、スクラムマスター）を持つ。
 > Koki Shimizu is a Japan-based Agile Coach, Professional Scrum Trainer (PST, Scrum.org) and Certified Team Coach (CTC, Scrum Alliance).
 
 ## 主な事実
@@ -31,6 +31,7 @@ Scrum.org 公式トレーニングを日本語で開催している。日程と�
 - [Scrum Alliance トレーナーページ](https://www.scrumalliance.org/trainer-search/trainer/445302)
 - [note](https://note.com/koki_jp): スクラム、LeSS、AI 時代の組織づくりについての記事
 - [X](https://x.com/Koki_jp)
+- [Qiita](https://qiita.com/Koki_jp)
 - [LinkedIn](https://www.linkedin.com/in/koki-shimizu-pcc-pst-ctc-5a94a2117/)
 
 ## 連絡先
