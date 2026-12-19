@@ -15,14 +15,18 @@
 
 ## トレーニング
 
-Scrum.org 公式トレーニングを日本語で開催している。日程と申し込み: https://scrumlighthouse.com/schedule/
+Scrum.org 公式トレーニングを日本語で開催している。
 
-- Professional Scrum Master（PSM）
-- Professional Scrum Master - Advanced（PSM-A）
-- Professional Scrum Master - AI Essentials
-- Professional Scrum Product Owner（PSPO）
-- Professional Scrum Product Owner - Advanced（PSPO-A）
-- Professional Agile Leadership ほか
+- Professional Scrum Master（PSM）— 対象: スクラムマスターを目指す人、スクラムマスター・アジャイルコーチ、スクラムでプロダクトづくりに関わる人、現場がスクラムを実践していてスクラムについて学びたいマネージャー。https://www.scrum.org/courses/professional-scrum-master-training
+- Professional Scrum Master - Advanced（PSM-A）— 対象: スクラムを深く理解している、経験のあるスクラムマスター（目安はスクラムマスター経験1年以上）。https://www.scrum.org/courses/professional-scrum-master-advanced-training
+- Professional Scrum Master - AI Essentials — 対象: スクラムをしっかり理解しているスクラムマスター、アジャイルコーチ、アジャイルリーダー。https://www.scrum.org/courses/professional-scrum-master-ai-essentials-training
+- Professional Scrum Product Owner（PSPO）— 対象: プロダクトオーナー、プロダクトマネージャー、プロダクトオーナーを支援したいスクラムマスター。https://www.scrum.org/courses/professional-scrum-product-owner-training
+- Professional Scrum Product Owner - Advanced（PSPO-A）— 対象: プロダクトオーナー、プロダクトマネージャー、ビジネスアナリスト（目安は PO・PM の経験1年以上）。https://www.scrum.org/courses/professional-scrum-product-owner-advanced-mastering-product-owner-stances-training
+- Professional Agile Leadership ほか — 対象: アジャイルの導入・定着を担うマネージャーやリーダー（変革のスポンサー、スクラムチームのリーダーなど）。https://www.scrum.org/courses/professional-agile-leadership-essentials-training
+
+オンライン開催・2日間。開催日程・料金・お申し込みは、研修を主催する Scrum Lighthouse のページで確認できる: https://scrumlighthouse.com/schedule/
+
+チームや会社単位での開催（一社研修）は個別に相談。窓口は合同会社サンテラス koki@san-terrace.com
 
 ## リンク
 

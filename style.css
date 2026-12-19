@@ -64,10 +64,18 @@ h1 {
 .hero__lead { margin: 0 0 calc(var(--space) * 0.25); }
 
 .hero__tagline {
-  margin: 0 0 calc(var(--space) * 1.5);
+  margin: 0 0 calc(var(--space) * 0.75);
   color: var(--color-muted);
   font-size: 0.95rem;
 }
+
+.hero__offer {
+  margin: 0 0 calc(var(--space) * 1.5);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.nowrap { white-space: nowrap; }
 
 .button {
   display: inline-block;
@@ -162,6 +170,27 @@ ul { padding-left: 1.25rem; }
   color: var(--color-muted);
   font-variant-numeric: tabular-nums;
 }
+
+.courses { margin: 0 0 var(--space); }
+.courses li { margin-bottom: 0.5rem; }
+.courses__for {
+  display: block;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.training__note {
+  margin: 0 0 var(--space);
+  font-size: 0.95rem;
+}
+
+.training__corporate {
+  margin: calc(var(--space) * 1.5) 0 0;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+.training__corporate a { white-space: nowrap; }
 
 .voices__note {
   margin: 0 0 var(--space);
